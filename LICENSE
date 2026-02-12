@@ -1,0 +1,60 @@
+MIT License
+
+Copyright (c) 2026 Akash Vimal
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+## Image Credits
+
+All images used in this project are sourced from [Unsplash](https://unsplash.com) under the [Unsplash License](https://unsplash.com/license).
+
+### Image Attribution
+
+- Hero Background: Photo by [NASA](https://unsplash.com/@nasa)
+- Destination Images: Various Unsplash photographers
+- Testimonial Avatars: Various Unsplash photographers
+- Blog Images: Various Unsplash photographers
+
+For specific image attributions, please visit the Unsplash website.
+
+---
+
+## Third-Party Libraries
+
+This project uses the following third-party libraries:
+
+1. **Font Awesome** - License: [CC BY 4.0](https://fontawesome.com/license)
+2. **GSAP (GreenSock Animation Platform)** - License: [Standard License](https://greensock.com/standard-license/)
+3. **Google Fonts (Poppins)** - License: [OFL](https://fonts.google.com/specimen/Poppins)
+
+---
+
+## Privacy Notice
+
+This is a demonstration project. The contact forms and email subscriptions are simulated and do not actually collect or store any data. In a production environment, you would need to:
+
+1. Implement proper backend handling for forms
+2. Add a privacy policy compliant with GDPR/CCPA
+3. Implement proper email service integration
+4. Add SSL/TLS certificate for secure data transmission
+5. Implement proper data storage and security measures
+
+For questions about this license or the project, please contact: info@travelx.example.com

@@ -1,0 +1,1022 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="TravelX - Your trusted partner for seamless travel planning. Discover inspiring destinations, create unforgettable memories, and travel with confidence.">
+    <meta name="keywords"
+        content="travel, tourism, vacation, holiday, destinations, travel packages, adventure, tourism agency">
+    <meta name="author" content="Akash Vimal">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="TravelX - Embark on Your Dream Journey">
+    <meta property="og:description"
+        content="Discover inspiring destinations, create unforgettable memories, and travel with confidence.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://travelx.example.com">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=1200">
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="TravelX - Embark on Your Dream Journey">
+    <meta name="twitter:description"
+        content="Discover inspiring destinations, create unforgettable memories, and travel with confidence.">
+    <meta name="twitter:image" content="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=1200">
+
+    <title>TravelX - Your Dream Journey Starts Here | Travel Agency</title>
+    <link rel="canonical" href="https://travelx.example.com">
+    <link rel="icon" type="image/x-icon" href="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=32&h=32">
+
+    <!-- Preload Critical Resources -->
+    <link rel="preload" href="assets/css/style.css" as="style">
+    <link rel="preload" href="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=1920" as="image">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <!-- Skip Navigation Link for Accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-content">
+            <div class="preloader-icon">
+                <i class="fas fa-plane"></i>
+            </div>
+            <p>Loading Your Journey...</p>
+        </div>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Scroll to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Notification Toast -->
+    <div class="toast" id="toast">
+        <span class="toast-message"></span>
+    </div>
+
+    <!-- Home Section -->
+    <section class="home" id="home">
+        <div class="home-box">
+            <nav class="navbar" role="navigation" aria-label="Main navigation">
+                <div class="logo bars">
+                    <button class="bar" id="mobileMenuBtn" aria-label="Open menu" aria-expanded="false">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                    <a href="#home" class="logo-link">
+                        <i class="fas fa-globe-americas"></i>
+                        <h3>TravelX</h3>
+                    </a>
+                </div>
+
+                <div class="menu" id="menu" role="dialog" aria-label="Mobile menu">
+                    <button class="close" id="closeMenu" aria-label="Close menu">
+                        <i class="fas fa-times"></i>
+                    </button>
+                    <ul class="nav-links" role="list">
+                        <li><a href="#home" class="nav-link">Home</a></li>
+                        <li><a href="#about" class="nav-link">About</a></li>
+                        <li><a href="#destinations" class="nav-link">Destinations</a></li>
+                        <li><a href="#packages" class="nav-link">Packages</a></li>
+                        <li><a href="#services" class="nav-link">Services</a></li>
+                        <li><a href="#contact" class="nav-link">Contact</a></li>
+                    </ul>
+                    <div class="mobile-auth">
+                        <a href="#signup" class="btn btn-outline">Sign Up</a>
+                        <a href="#login" class="btn btn-primary">Login</a>
+                    </div>
+                </div>
+
+                <div class="nav-auth">
+                    <a href="#signup" class="btn btn-outline">Sign Up</a>
+                    <a href="#login" class="btn btn-primary">Login</a>
+                </div>
+            </nav>
+
+            <div class="hero-content">
+                <span class="hero-badge">Trusted by 50,000+ Travelers</span>
+                <h5>Welcome to TravelX</h5>
+                <h1>Let's Embark on Your Dream Journey</h1>
+                <p>Discover inspiring destinations, create unforgettable memories, and travel with confidence. Your
+                    adventure starts here.</p>
+
+                <div class="search-container">
+                    <form class="search-form" id="searchForm" role="search">
+                        <div class="search-input-group">
+                            <i class="fas fa-search search-icon"></i>
+                            <input type="text" id="searchInput" placeholder="Where do you want to go?"
+                                aria-label="Search destinations">
+                            <button type="submit" class="search-btn">Search</button>
+                        </div>
+                    </form>
+                    <div class="search-suggestions" id="searchSuggestions" hidden>
+                        <ul role="listbox" aria-label="Search suggestions">
+                            <li role="option" data-value="bali">Bali, Indonesia</li>
+                            <li role="option" data-value="paris">Paris, France</li>
+                            <li role="option" data-value="tokyo">Tokyo, Japan</li>
+                            <li role="option" data-value="maldives">Maldives</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">500+</span>
+                        <span class="stat-label">Destinations</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">50K+</span>
+                        <span class="stat-label">Happy Travelers</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">98%</span>
+                        <span class="stat-label">Satisfaction Rate</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main id="main-content">
+        <!-- Travel Planning Section -->
+        <section class="travel" id="services">
+            <div class="container">
+                <div class="section-header">
+                    <span class="label">Why Choose Us</span>
+                    <h2 class="heading">Seamless Travel Experience</h2>
+                    <p>We make your travel dreams a reality with personalized services and expert guidance.</p>
+                </div>
+
+                <div class="features-grid">
+                    <div class="feature-card box1">
+                        <div class="feature-icon">
+                            <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=200&h=200&fit=crop"
+                                alt="Travel planning icon" loading="lazy">
+                        </div>
+                        <div class="feature-content">
+                            <h4>Seamless Travel Planning</h4>
+                            <p>Our expert team handles every detail of your journey, from flights to accommodations,
+                                ensuring a stress-free experience.</p>
+                            <a href="#learn-more" class="feature-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="feature-card box2">
+                        <div class="feature-icon">
+                            <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=200&h=200&fit=crop"
+                                alt="Custom experiences icon" loading="lazy">
+                        </div>
+                        <div class="feature-content">
+                            <h4>Tailored Experiences</h4>
+                            <p>Every trip is unique. We create personalized itineraries that match your interests,
+                                budget, and travel style.</p>
+                            <a href="#learn-more" class="feature-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="feature-card box3">
+                        <div class="feature-icon">
+                            <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=200&h=200&fit=crop"
+                                alt="Trusted service icon" loading="lazy">
+                        </div>
+                        <div class="feature-content">
+                            <h4>Reliable & Trustworthy</h4>
+                            <p>With years of experience and thousands of satisfied customers, we guarantee exceptional
+                                service and support.</p>
+                            <a href="#learn-more" class="feature-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about" id="about">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-images">
+                        <div class="about-img main-img">
+                            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&h=600&fit=crop"
+                                alt="Beautiful beach destination" loading="lazy">
+                        </div>
+                        <div class="about-img secondary-img">
+                            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=400&h=400&fit=crop"
+                                alt="Mountain landscape" loading="lazy">
+                        </div>
+                        <div class="experience-badge">
+                            <span class="years">15+</span>
+                            <span class="text">Years of Experience</span>
+                        </div>
+                    </div>
+
+                    <div class="about-content">
+                        <span class="label">About TravelX</span>
+                        <h2 class="heading">Creating Unforgettable Travel Experiences Since 2009</h2>
+                        <p class="about-text">At TravelX, we believe that travel is more than just visiting new
+                            places—it's about immersing yourself in different cultures, creating lasting memories, and
+                            discovering the world in a meaningful way.</p>
+                        <p class="about-text">Our mission is to make travel accessible, enjoyable, and memorable for
+                            everyone. Whether you're planning a romantic getaway, family vacation, or solo adventure,
+                            we're here to turn your travel dreams into reality.</p>
+
+                        <div class="about-features">
+                            <div class="about-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Expert Travel Consultants</span>
+                            </div>
+                            <div class="about-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>24/7 Customer Support</span>
+                            </div>
+                            <div class="about-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Best Price Guarantee</span>
+                            </div>
+                            <div class="about-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Flexible Booking Options</span>
+                            </div>
+                        </div>
+
+                        <a href="#contact" class="btn btn-primary">Get in Touch</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Destinations Section -->
+        <section class="destinations" id="destinations">
+            <div class="container">
+                <div class="section-header">
+                    <span class="label">Explore</span>
+                    <h2 class="heading">City Escapes & Nature Retreats</h2>
+                    <p>Discover breathtaking destinations around the world, from bustling cities to serene natural
+                        landscapes.</p>
+                    <a href="#all-destinations" class="btn btn-outline">View All Destinations <i
+                            class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="destinations-gallery">
+                    <div class="destination-card featured box1">
+                        <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=800&h=600&fit=crop"
+                            alt="Bali Temple" loading="lazy">
+                        <div class="destination-overlay">
+                            <div class="destination-info">
+                                <h3>Bali</h3>
+                                <p><i class="fas fa-map-marker-alt"></i> Indonesia</p>
+                                <div class="destination-meta">
+                                    <span class="rating"><i class="fas fa-star"></i> 4.9</span>
+                                    <span class="price">From $449</span>
+                                </div>
+                                <a href="#book-now" class="btn btn-primary">Book Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="destination-card box2">
+                        <img src="https://images.unsplash.com/photo-1499856871940-b09fe5ba3e05?w=600&h=400&fit=crop"
+                            alt="Santorini, Greece" loading="lazy">
+                        <div class="destination-overlay">
+                            <div class="destination-info">
+                                <h3>Santorini</h3>
+                                <p><i class="fas fa-map-marker-alt"></i> Greece</p>
+                                <div class="destination-meta">
+                                    <span class="rating"><i class="fas fa-star"></i> 4.8</span>
+                                    <span class="price">From $599</span>
+                                </div>
+                                <a href="#book-now" class="btn btn-primary">Book Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="destination-card box3">
+                        <img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=600&h=400&fit=crop"
+                            alt="Tokyo, Japan" loading="lazy">
+                        <div class="destination-overlay">
+                            <div class="destination-info">
+                                <h3>Tokyo</h3>
+                                <p><i class="fas fa-map-marker-alt"></i> Japan</p>
+                                <div class="destination-meta">
+                                    <span class="rating"><i class="fas fa-star"></i> 4.7</span>
+                                    <span class="price">From $529</span>
+                                </div>
+                                <a href="#book-now" class="btn btn-primary">Book Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="destination-card box4">
+                        <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=600&h=400&fit=crop"
+                            alt="Paris, France" loading="lazy">
+                        <div class="destination-overlay">
+                            <div class="destination-info">
+                                <h3>Paris</h3>
+                                <p><i class="fas fa-map-marker-alt"></i> France</p>
+                                <div class="destination-meta">
+                                    <span class="rating"><i class="fas fa-star"></i> 4.6</span>
+                                    <span class="price">From $479</span>
+                                </div>
+                                <a href="#book-now" class="btn btn-primary">Book Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="destination-card box5">
+                        <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=600&h=400&fit=crop"
+                            alt="Maldives" loading="lazy">
+                        <div class="destination-overlay">
+                            <div class="destination-info">
+                                <h3>Maldives</h3>
+                                <p><i class="fas fa-map-marker-alt"></i> Maldives</p>
+                                <div class="destination-meta">
+                                    <span class="rating"><i class="fas fa-star"></i> 4.9</span>
+                                    <span class="price">From $899</span>
+                                </div>
+                                <a href="#book-now" class="btn btn-primary">Book Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Travel Packages Section -->
+        <section class="packages" id="packages">
+            <div class="container">
+                <div class="section-header">
+                    <span class="label">Special Offers</span>
+                    <h2 class="heading">Unlock Exclusive Travel Deals</h2>
+                    <p>Choose from our carefully curated travel packages designed for every budget and preference.</p>
+                </div>
+
+                <div class="packages-grid">
+                    <div class="package-card featured box1">
+                        <div class="package-badge">Best Seller</div>
+                        <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&h=500&fit=crop"
+                            alt="Luxury Resort" loading="lazy">
+                        <div class="package-content">
+                            <h3>Bali Paradise Package</h3>
+                            <p class="location"><i class="fas fa-map-marker-alt"></i> Bali, Indonesia</p>
+                            <div class="package-features">
+                                <span><i class="fas fa-bed"></i> 5 Nights</span>
+                                <span><i class="fas fa-utensils"></i> Breakfast</span>
+                                <span><i class="fas fa-plane"></i> Flights</span>
+                            </div>
+                            <div class="package-rating">
+                                <span class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                </span>
+                                <span class="reviews">853 Reviews</span>
+                            </div>
+                            <div class="package-price">
+                                <span class="price">$1,299</span>
+                                <span class="per">per person</span>
+                            </div>
+                            <a href="#book-now" class="btn btn-primary btn-block">Book Now</a>
+                        </div>
+                    </div>
+
+                    <div class="package-card box2">
+                        <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800&h=500&fit=crop"
+                            alt="Mountain Resort" loading="lazy">
+                        <div class="package-content">
+                            <h3>Swiss Alps Adventure</h3>
+                            <p class="location"><i class="fas fa-map-marker-alt"></i> Switzerland</p>
+                            <div class="package-features">
+                                <span><i class="fas fa-bed"></i> 4 Nights</span>
+                                <span><i class="fas fa-utensils"></i> Half Board</span>
+                                <span><i class="fas fa-plane"></i> Flights</span>
+                            </div>
+                            <div class="package-rating">
+                                <span class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="far fa-star"></i>
+                                </span>
+                                <span class="reviews">642 Reviews</span>
+                            </div>
+                            <div class="package-price">
+                                <span class="price">$1,899</span>
+                                <span class="per">per person</span>
+                            </div>
+                            <a href="#book-now" class="btn btn-primary btn-block">Book Now</a>
+                        </div>
+                    </div>
+
+                    <div class="package-card box3">
+                        <img src="https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800&h=500&fit=crop"
+                            alt="Beach Villa" loading="lazy">
+                        <div class="package-content">
+                            <h3>Maldives Escape</h3>
+                            <p class="location"><i class="fas fa-map-marker-alt"></i> Maldives</p>
+                            <div class="package-features">
+                                <span><i class="fas fa-bed"></i> 7 Nights</span>
+                                <span><i class="fas fa-utensils"></i> All Inclusive</span>
+                                <span><i class="fas fa-plane"></i> Flights</span>
+                            </div>
+                            <div class="package-rating">
+                                <span class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </span>
+                                <span class="reviews">421 Reviews</span>
+                            </div>
+                            <div class="package-price">
+                                <span class="price">$2,499</span>
+                                <span class="per">per person</span>
+                            </div>
+                            <a href="#book-now" class="btn btn-primary btn-block">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cta-center">
+                    <a href="#all-packages" class="btn btn-outline btn-large">View All Packages</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials" id="testimonials">
+            <div class="testimonials-bg">
+                <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=1920&h=1080&fit=crop" alt=""
+                    loading="lazy" aria-hidden="true">
+            </div>
+            <div class="container">
+                <div class="section-header light">
+                    <span class="label">Testimonials</span>
+                    <h2 class="heading">Adventurers' Voices</h2>
+                    <p>Real stories from our adventurous community</p>
+                </div>
+
+                <div class="testimonials-slider" id="testimonialsSlider">
+                    <div class="testimonial-track" id="testimonialTrack">
+                        <div class="testimonial-card">
+                            <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                            <p class="testimonial-text">"TravelX made our honeymoon absolutely magical! Every detail was
+                                perfectly planned, and we felt like royalty throughout our journey. Highly recommend!"
+                            </p>
+                            <div class="testimonial-author">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=face"
+                                    alt="Marvin Davin" loading="lazy">
+                                <div class="author-info">
+                                    <h4>Marvin Davin</h4>
+                                    <span>Traveler</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                            <p class="testimonial-text">"The best travel experience I've ever had! The team at TravelX
+                                went above and beyond to make our family vacation unforgettable. We'll definitely book
+                                again!"</p>
+                            <div class="testimonial-author">
+                                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop&crop=face"
+                                    alt="Sarah Johnson" loading="lazy">
+                                <div class="author-info">
+                                    <h4>Sarah Johnson</h4>
+                                    <span>Family Traveler</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                            <p class="testimonial-text">"As a solo traveler, I was nervous about planning my trip to
+                                Southeast Asia. TravelX made everything seamless and I met amazing people along the
+                                way!"</p>
+                            <div class="testimonial-author">
+                                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&h=100&fit=crop&crop=face"
+                                    alt="Michael Chen" loading="lazy">
+                                <div class="author-info">
+                                    <h4>Michael Chen</h4>
+                                    <span>Solo Traveler</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                            <p class="testimonial-text">"Incredible attention to detail! The itinerary was perfectly
+                                balanced between adventure and relaxation. We can't wait to book our next trip with
+                                TravelX!"</p>
+                            <div class="testimonial-author">
+                                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop&crop=face"
+                                    alt="Emma Wilson" loading="lazy">
+                                <div class="author-info">
+                                    <h4>Emma Wilson</h4>
+                                    <span>Adventure Seeker</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                            <p class="testimonial-text">"The best investment we made for our anniversary trip! TravelX
+                                handled everything flawlessly. The resort they recommended was absolutely perfect!"</p>
+                            <div class="testimonial-author">
+                                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&crop=face"
+                                    alt="David Park" loading="lazy">
+                                <div class="author-info">
+                                    <h4>David Park</h4>
+                                    <span>Couple Traveler</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                            <p class="testimonial-text">"Professional, reliable, and genuinely caring team! They helped
+                                us plan the perfect honeymoon within our budget. Thank you TravelX!"</p>
+                            <div class="testimonial-author">
+                                <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=100&h=100&fit=crop&crop=face"
+                                    alt="Lisa Martinez" loading="lazy">
+                                <div class="author-info">
+                                    <h4>Lisa Martinez</h4>
+                                    <span>Honeymooner</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="slider-controls">
+                        <button class="slider-btn prev" id="prevTestimonial" aria-label="Previous testimonial">
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+                        <div class="slider-dots" id="testimonialDots"></div>
+                        <button class="slider-btn next" id="nextTestimonial" aria-label="Next testimonial">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq" id="faq">
+            <div class="container">
+                <div class="section-header">
+                    <span class="label">Help Center</span>
+                    <h2 class="heading">Frequently Asked Questions</h2>
+                    <p>Find answers to common questions about planning your perfect trip.</p>
+                </div>
+
+                <div class="faq-grid">
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>How do I book a travel package?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer" hidden>
+                            <p>Booking is easy! Simply browse our travel packages, select your preferred option, and
+                                click "Book Now." Fill in your details, choose your travel dates, and complete the
+                                payment. You'll receive a confirmation email with all the details.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>Can I customize my travel itinerary?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer" hidden>
+                            <p>Absolutely! We specialize in creating personalized travel experiences. Contact our travel
+                                consultants, and they'll work with you to tailor every aspect of your trip to your
+                                preferences and budget.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>What is your cancellation policy?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer" hidden>
+                            <p>Our cancellation policy varies by package. Generally, cancellations made 30+ days before
+                                departure receive a full refund. Cancellations made 15-30 days prior receive a 50%
+                                refund. Please check the specific package details for exact terms.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>Do you offer travel insurance?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer" hidden>
+                            <p>Yes, we highly recommend travel insurance for all our trips. We offer comprehensive
+                                travel insurance packages that cover trip cancellation, medical emergencies, lost
+                                luggage, and more. You can add it during the booking process.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>What payment methods do you accept?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer" hidden>
+                            <p>We accept various payment methods including credit/debit cards (Visa, MasterCard,
+                                American Express), PayPal, bank transfers, and select cryptocurrency options. All
+                                transactions are secure and encrypted.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>Is airport transfer included in packages?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer" hidden>
+                            <p>Most of our packages include airport transfers. Please check the package details for
+                                specific inclusions. If not included, we can arrange transfers at an additional cost.
+                                Just let us know during booking.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog/Articles Section -->
+        <section class="blog" id="blog">
+            <div class="container">
+                <div class="section-header">
+                    <span class="label">Resources</span>
+                    <h2 class="heading">Latest Articles</h2>
+                    <p>Travel tips, guides, and inspiration for your next adventure.</p>
+                </div>
+
+                <div class="blog-grid">
+                    <article class="blog-card featured">
+                        <div class="blog-image">
+                            <img src="https://images.unsplash.com/photo-1503220317375-aaad61436b39?w=800&h=500&fit=crop"
+                                alt="Hidden gems in Southeast Asia" loading="lazy">
+                            <span class="blog-category">Destination Discovery</span>
+                        </div>
+                        <div class="blog-content">
+                            <h3>10 Must-Visit Hidden Gems in Southeast Asia</h3>
+                            <p>Explore off-the-beaten-path destinations that most tourists miss. From pristine beaches
+                                to ancient temples, discover the secrets of Southeast Asia.</p>
+                            <div class="blog-meta">
+                                <div class="author">
+                                    <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=100&h=100&fit=crop&crop=face"
+                                        alt="Sandy Aldiansyah" loading="lazy">
+                                    <span>Sandy Aldiansyah</span>
+                                </div>
+                                <span class="read-time"><i class="far fa-clock"></i> 9 min read</span>
+                            </div>
+                            <a href="#article1" class="btn btn-text">Read More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <div class="blog-sidebar">
+                        <article class="blog-card-small box1">
+                            <div class="blog-image">
+                                <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=400&h=300&fit=crop"
+                                    alt="Family travel" loading="lazy">
+                            </div>
+                            <div class="blog-content">
+                                <span class="blog-category">Family Travel</span>
+                                <h3>Traveling with Kids: Tips for Stress-Free Family Adventures</h3>
+                                <span class="read-time"><i class="far fa-clock"></i> 7 min read</span>
+                                <a href="#article2" class="btn btn-text">Read More <i
+                                        class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </article>
+
+                        <article class="blog-card-small box2">
+                            <div class="blog-image">
+                                <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=400&h=300&fit=crop"
+                                    alt="Food and travel" loading="lazy">
+                            </div>
+                            <div class="blog-content">
+                                <span class="blog-category">Food & Travel</span>
+                                <h3>Culinary Adventures: Exploring World Cuisines</h3>
+                                <span class="read-time"><i class="far fa-clock"></i> 5 min read</span>
+                                <a href="#article3" class="btn btn-text">Read More <i
+                                        class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </article>
+
+                        <article class="blog-card-small box3">
+                            <div class="blog-image">
+                                <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=400&h=300&fit=crop"
+                                    alt="Budget travel" loading="lazy">
+                            </div>
+                            <div class="blog-content">
+                                <span class="blog-category">Budget Travel</span>
+                                <h3>Traveling on a Budget: Tips for Affordable Adventures</h3>
+                                <span class="read-time"><i class="far fa-clock"></i> 7 min read</span>
+                                <a href="#article4" class="btn btn-text">Read More <i
+                                        class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </article>
+
+                        <article class="blog-card-small box4">
+                            <div class="blog-image">
+                                <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=400&h=300&fit=crop"
+                                    alt="Travel tips" loading="lazy">
+                            </div>
+                            <div class="blog-content">
+                                <span class="blog-category">Travel Tips</span>
+                                <h3>Essential Travel Tips for First-Time International Travelers</h3>
+                                <span class="read-time"><i class="far fa-clock"></i> 6 min read</span>
+                                <a href="#article5" class="btn btn-text">Read More <i
+                                        class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter Section -->
+        <section class="newsletter" id="newsletter">
+            <div class="container">
+                <div class="newsletter-content">
+                    <div class="newsletter-text">
+                        <h2>Stay Updated with TravelX</h2>
+                        <p>Subscribe to our newsletter and get exclusive deals, travel tips, and inspiration delivered
+                            to your inbox.</p>
+                    </div>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <div class="input-group">
+                            <input type="email" id="newsletterEmail" placeholder="Enter your email address" required
+                                aria-label="Email address">
+                            <button type="submit" class="btn btn-primary">Subscribe</button>
+                        </div>
+                        <p class="newsletter-disclaimer">By subscribing, you agree to our <a href="#privacy">Privacy
+                                Policy</a> and <a href="#terms">Terms of Service</a>.</p>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact" id="contact">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <span class="label">Get in Touch</span>
+                        <h2 class="heading">Plan Your Dream Vacation</h2>
+                        <p>Have questions or need help planning your trip? Our travel experts are here to assist you
+                            24/7.</p>
+
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <h4>Our Office</h4>
+                                    <p>123 Travel Street, Lucknow, AC 12345</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-phone-alt"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <h4>Phone</h4>
+                                    <p><a href="tel:+1234567890">+1 (234) 567-890</a></p>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <h4>Email</h4>
+                                    <p><a href="mailto:info@travelx.example.com">info@travelx.example.com</a></p>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <h4>Working Hours</h4>
+                                    <p>Mon - Fri: 9:00 AM - 6:00 PM<br>Sat - Sun: 10:00 AM - 4:00 PM</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="social-links">
+                            <a href="#facebook" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#twitter" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                            <a href="#instagram" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="#linkedin" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#youtube" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-wrapper">
+                        <form class="contact-form" id="contactForm">
+                            <h3>Send us a Message</h3>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="contactName">Full Name *</label>
+                                    <input type="text" id="contactName" name="name" required placeholder="Akash Vimal">
+                                </div>
+                                <div class="form-group">
+                                    <label for="contactEmail">Email Address *</label>
+                                    <input type="email" id="contactEmail" name="email" required
+                                        placeholder="akash@example.com">
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="contactPhone">Phone Number</label>
+                                    <input type="tel" id="contactPhone" name="phone" placeholder="+1 (234) 567-890">
+                                </div>
+                                <div class="form-group">
+                                    <label for="contactSubject">Subject</label>
+                                    <select id="contactSubject" name="subject">
+                                        <option value="">Select a subject</option>
+                                        <option value="booking">Booking Inquiry</option>
+                                        <option value="custom">Custom Trip Planning</option>
+                                        <option value="support">Customer Support</option>
+                                        <option value="partnership">Partnership Opportunities</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contactMessage">Message *</label>
+                                <textarea id="contactMessage" name="message" rows="5" required
+                                    placeholder="Tell us about your dream vacation..."></textarea>
+                            </div>
+
+                            <div class="form-group checkbox-group">
+                                <input type="checkbox" id="contactNewsletter" name="newsletter">
+                                <label for="contactNewsletter">Subscribe to our newsletter for exclusive deals and
+                                    travel tips</label>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Partners Section -->
+        <section class="partners" id="partners">
+            <div class="container">
+                <p class="partners-title">Trusted by leading travel brands worldwide</p>
+                <div class="partners-slider">
+                    <div class="partners-track">
+                        <div class="partner-logo"><i class="fas fa-hotel"></i> <span>Grand Hotels</span></div>
+                        <div class="partner-logo"><i class="fas fa-plane"></i> <span>SkyWays</span></div>
+                        <div class="partner-logo"><i class="fas fa-car"></i> <span>TravelCar</span></div>
+                        <div class="partner-logo"><i class="fas fa-ship"></i> <span>OceanCruise</span></div>
+                        <div class="partner-logo"><i class="fas fa-map"></i> <span>ExploreMaps</span></div>
+                        <div class="partner-logo"><i class="fas fa-compass"></i> <span>AdventureCo</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-main">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <a href="#home" class="footer-logo">
+                            <i class="fas fa-globe-americas"></i>
+                            <span>TravelX</span>
+                        </a>
+                        <p>Your trusted partner for seamless travel planning. Discover inspiring destinations, create
+                            unforgettable memories, and travel with confidence.</p>
+                        <div class="footer-social">
+                            <a href="#facebook" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#twitter" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                            <a href="#instagram" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="#linkedin" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#youtube" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="footer-links">
+                        <h4>Quick Links</h4>
+                        <ul role="list">
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#about">About Us</a></li>
+                            <li><a href="#destinations">Destinations</a></li>
+                            <li><a href="#packages">Packages</a></li>
+                            <li><a href="#blog">Blog</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-links">
+                        <h4>Support</h4>
+                        <ul role="list">
+                            <li><a href="#faq">FAQ</a></li>
+                            <li><a href="#help">Help Center</a></li>
+                            <li><a href="#booking">Booking Guide</a></li>
+                            <li><a href="#cancellation">Cancellation Policy</a></li>
+                            <li><a href="#privacy">Privacy Policy</a></li>
+                            <li><a href="#terms">Terms & Conditions</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-links">
+                        <h4>Services</h4>
+                        <ul role="list">
+                            <li><a href="#flights">Flight Booking</a></li>
+                            <li><a href="#hotels">Hotel Reservations</a></li>
+                            <li><a href="#tours">Tour Packages</a></li>
+                            <li><a href="#cruises">Cruise Booking</a></li>
+                            <li><a href="#insurance">Travel Insurance</a></li>
+                            <li><a href="#corporate">Corporate Travel</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-contact">
+                        <h4>Contact Info</h4>
+                        <ul role="list">
+                            <li><i class="fas fa-map-marker-alt"></i> 123 Travel Street, Lucknow</li>
+                            <li><i class="fas fa-phone-alt"></i> <a href="tel:+1234567890">+1 (234) 567-890</a></li>
+                            <li><i class="fas fa-envelope"></i> <a
+                                    href="mailto:info@travelx.example.com">info@travelx.example.com</a></li>
+                        </ul>
+                        <div class="footer-apps">
+                            <a href="#appstore" class="app-btn" aria-label="Download on App Store">
+                                <i class="fab fa-apple"></i>
+                                <span>App Store</span>
+                            </a>
+                            <a href="#playstore" class="app-btn" aria-label="Get it on Google Play">
+                                <i class="fab fa-google-play"></i>
+                                <span>Google Play</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-legal">
+                    <p>&copy; 2026 TravelX. All rights reserved. Designed with <i class="fas fa-heart"></i> by Akash
+                        Vimal</p>
+                    <div class="legal-links">
+                        <a href="#privacy">Privacy Policy</a>
+                        <a href="#terms">Terms of Service</a>
+                        <a href="#cookies">Cookie Policy</a>
+                        <a href="#sitemap">Sitemap</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- GSAP for Animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.4/gsap.min.js"
+        integrity="sha512-EZI2cBcGPnmR89wTgVnN3602Yyi7muWo8y1B3a8WmIv1J9tYG+udH4LvmYjLiGp37yHB7FfaPBo8ly178m9g4Q=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.4/ScrollTrigger.min.js"
+        integrity="sha512-OzC82YiH3UmMMs6Ydd9f2i7mS+UFL5f977iIoJ6oy07AJT+ePds9QOEtqXztSH29Nzua59fYS36knmMcv79GOg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+    <!-- Custom JavaScript -->
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>
